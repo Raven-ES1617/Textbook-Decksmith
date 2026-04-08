@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Textbook Decksmith</string>
+    <string name="title_activity_main">Textbook Decksmith</string>
+    <string name="package_name">com.decksmith.textbook</string>
+    <string name="custom_url_scheme">com.decksmith.textbook</string>
+</resources>
